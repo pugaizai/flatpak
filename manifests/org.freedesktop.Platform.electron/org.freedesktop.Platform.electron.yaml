@@ -26,8 +26,8 @@ modules:
       - type: file
         dest-filename: electron.zip
         only-arches: [aarch64]
-        url: https://github.com/electron/electron/releases/download/v45.5.0/electron-v45.5.0-linux-arm64.zip
-        sha256: f2bd21b4167dbf0d27968347127afa6703161fdb513b1f3c61da5de9289cac0a
+        url: https://github.com/electron/electron/releases/download/v45.6.0/electron-v45.6.0-linux-arm64.zip
+        sha256: cfd7a0d5a21fd69a52f58447d016006486012634f10d5954772f286a3a68d395
         x-checker-data:
           type: anitya
           project-id: 17779
@@ -36,8 +36,8 @@ modules:
       - type: file
         dest-filename: electron.zip
         only-arches: [x86_64]
-        url: https://github.com/electron/electron/releases/download/v45.5.0/electron-v45.5.0-linux-x64.zip
-        sha256: 36b44cd0c3d355ee74557bea2353e4539f96e1a09733a52a052bd093134a6142
+        url: https://github.com/electron/electron/releases/download/v45.6.0/electron-v45.6.0-linux-x64.zip
+        sha256: eff2a0a09060c5ab97420a0bcc00d23c43e704553f13d5d4407a42ffad6ac772
         x-checker-data:
           type: anitya
           project-id: 17779
