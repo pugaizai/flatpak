@@ -93,8 +93,8 @@ modules:
           is-main-source: true
       - type: git
         url: https://github.com/flutter/flutter.git
-        tag: 3.50.1
-        commit: ae9b586f34a8443573f82ef57c3bf914a908cbf7
+        tag: 3.50.2
+        commit: 7ba05ddf9b7af365a5d690bd7c42718d74a17a75
         dest: flutter
         x-checker-data:
           type: git
