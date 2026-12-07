@@ -63,9 +63,9 @@ modules:
         dest-filename: apply_extra
       - type: extra-data
         filename: feishu-linux.deb
-        url: https://sf3-cn.feishucdn.com/obj/ee-appcenter/fc38d53a/Feishu-linux_x64-7.72.23.deb
-        sha256: 7c744ce101e29f50d8d0fc099788b64cb389dde3178178a7fce9ffcdbf296e13
-        size: 353992084
+        url: https://sf3-cn.feishucdn.com/obj/ee-appcenter/87b01489/Feishu-linux_x64-8.4.13.deb
+        sha256: cee50dedc9f48fded54ee415fdf5896e788ca9a26a4b6b5c3acfb70bd7afb88f
+        size: 460067860
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -75,9 +75,9 @@ modules:
           url-query: .versions.Linux_deb_x64.download_link
       - type: extra-data
         filename: feishu-linux.deb
-        url: https://sf3-cn.feishucdn.com/obj/ee-appcenter/8d668c7a/Feishu-linux_arm64-7.72.23.deb
-        sha256: 8052d22189546438e24b3691d64871805961ecea7a45804c75a2960ed2b8710e
-        size: 319927704
+        url: https://sf3-cn.feishucdn.com/obj/ee-appcenter/38ce8a13/Feishu-linux_arm64-8.4.13.deb
+        sha256: 510a4303b05c6758d7987732327ad89d0e704648a9554562124873a68355bf84
+        size: 399909656
         only-arches: [aarch64]
         x-checker-data:
           type: json
