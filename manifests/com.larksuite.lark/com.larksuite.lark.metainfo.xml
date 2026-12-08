@@ -17,8 +17,11 @@
     <control>keyboard</control>
   </recommends>
   <releases>
-    <release version="8.4.13" date="2026-12-03">
+    <release version="8.0.18" date="2026-10-10">
       <description></description>
+    </release>
+    <release version="8.4.13" date="2026-12-03">
+      <description/>
     </release>
     <release version="8.0.18" date="2026-10-10">
       <description/>
