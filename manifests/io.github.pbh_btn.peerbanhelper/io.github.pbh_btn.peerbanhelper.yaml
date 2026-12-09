@@ -40,10 +40,10 @@ modules:
     sources:
       - type: extra-data
         url: 
-          https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.6.0/peerbanhelper_9.6.0_all.deb
+          https://github.com/PBH-BTN/PeerBanHelper/releases/download/v9.7.0/peerbanhelper_9.7.0_all.deb
         filename: peerbanhelper.deb
-        sha256: fd1b43bb559ad8265a45249ec4558f1c5f8cd33b436c98da1029ab84e70f7146
-        size: 63721446
+        sha256: 5fa8e223a958e22093391f32f1d4af40edc338f275d089530e5149a49d745195
+        size: 65169810
         x-checker-data:
           type: json
           url: https://api.github.com/repos/PBH-BTN/PeerBanHelper/releases/latest
