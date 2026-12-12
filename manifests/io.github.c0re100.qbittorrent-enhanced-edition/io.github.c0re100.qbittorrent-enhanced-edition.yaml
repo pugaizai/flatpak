@@ -42,8 +42,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/boostorg/boost.git
-        tag: boost-1.92.0
-        commit: afdfa32505af73e3d208144b3f623f0096cb62b6
+        tag: boost-1.93.0
+        commit: 7b29ce9925907d4aa7c464f17207b49dd1c02d76
         x-checker-data:
           type: git
           tag-pattern: ^boost-([\d.]+)$
