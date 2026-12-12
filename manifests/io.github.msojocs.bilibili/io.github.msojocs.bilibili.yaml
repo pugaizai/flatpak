@@ -53,10 +53,10 @@ modules:
       - install -Dvm755 bilibili.sh ${FLATPAK_DEST}/bin/bilibili
     sources:
       - type: extra-data
-        url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.0-2/bilibili-asar-v1.21.0-2.tar.gz
-        sha256: f2f23eb4f8aa975d0c10b135a25aec4ecf9629ebf1072640574d502a5c76bd4e
+        url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-asar-v1.21.1-1.tar.gz
+        sha256: f863d240d5c1548c283e4fefe9e5ace7510c55a01fff058417b0ca769801976e
         filename: bilibili.tar.gz
-        size: 62636765
+        size: 62919806
         x-checker-data:
           type: json
           url: https://api.github.com/repos/msojocs/bilibili-linux/releases/latest
