@@ -63,9 +63,9 @@ modules:
         dest-filename: apply_extra
       - type: extra-data
         filename: lark-linux.deb
-        url: https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/4c647c08/Lark-linux_x64-8.0.18.deb
-        sha256: d161686c5ae52d699a148d764310869f55d3ca866d57a7e24963aafa80b67a3c
-        size: 445797560
+        url: https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/8afab53b/Lark-linux_x64-8.4.24.deb
+        sha256: 294c2ddb57bb8f41dfb3900b56a249b7b9bae002e450e4a25f23af66e713a17d
+        size: 423323236
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -75,9 +75,9 @@ modules:
           url-query: .versions.Linux_deb_x64.download_link
       - type: extra-data
         filename: lark-linux.deb
-        url: https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/25ef09d6/Lark-linux_arm64-8.0.18.deb
-        sha256: 2d3dd4ac5b0d30f0a0d3f6257fa6a28203030657bdf117aa57988065b8fa6eec
-        size: 408549164
+        url: https://lf16-larkversion.larksuitecdn.com/obj/lark-version-sg/d8dd10ff/Lark-linux_arm64-8.4.24.deb
+        sha256: 1b05244d4f0a0657845861fb108ad9c2f63ba8f388babcbae4895af95681e4f4
+        size: 436297896
         only-arches: [aarch64]
         x-checker-data:
           type: json
